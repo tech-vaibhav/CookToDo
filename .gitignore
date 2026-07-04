@@ -1,0 +1,22 @@
+# Version control ignores for CookToDo
+
+# Python backend files to ignore
+backend/.venv/
+backend/__pycache__/
+backend/*.pyc
+backend/*.pyo
+backend/*.db
+backend/.env
+
+# Node frontend files to ignore
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# IDE configurations & System files
+.vscode/
+.idea/
+.DS_Store
+*.log
+Thumbs.db
